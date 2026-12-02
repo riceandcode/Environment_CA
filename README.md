@@ -1,25 +1,16 @@
-# 🎈 Blank app template
+# EcoLab — Waste Audit
 
-A simple Streamlit app template for you to modify!
+A small Streamlit educational dashboard for recording waste weights and visualizing category shares. Enter your own measurements; no external dataset or environmental impact estimates are implied.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Run locally
 
-### How to run it on your own machine
+With uv installed and a compatible Python version:
 
-Prerequisite: install `uv` if you don't already have it.
-
+```bash
+uv sync
+uv run streamlit run streamlit_app.py
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
 
-1. Sync the dependencies
+## Manual checks
 
-   ```
-   $ uv sync
-   ```
-
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+Try all zero values, one nonzero category, and several categories. The displayed total should equal the sum of inputs and category shares should add to approximately 100% (rounding may apply).
